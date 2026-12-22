@@ -2,7 +2,7 @@ const CONFIG = { email: "swastik@vocorix.com" };
 const SUPABASE_URL = "https://gnciulkwhajhqgpshmtb.supabase.co";
 const SUPABASE_KEY = "sb_publishable_e28SjwMBk7z_n17q_DLiIQ_ox6dxF3W";
 
-const pages = [["/services", "What it does"], ["/process", "How it works"], ["/contact", "Contact"]];
+const pages = [["/services", "What it does"], ["/process", "How it works"], ["/industries/staffing", "Staffing agencies"], ["/contact", "Contact"]];
 const here = (location.pathname.replace(/\.html$/, "").replace(/\/index$/, "").replace(/\/$/, "")) || "/";
 
 document.getElementById("site-header").innerHTML =
@@ -14,7 +14,7 @@ document.getElementById("site-header").innerHTML =
 
 document.getElementById("site-footer").innerHTML =
   '<div class="wrap"><div class="foot"><a href="/" aria-label="Vocorix home"><img class="footer-logo" src="/brand/vocorix-logo-light.svg" alt="Vocorix" width="130" height="37"></a>' +
-  '<nav aria-label="Footer"><a href="/services">What it does</a><a href="/process">How it works</a><a href="/contact">Contact</a>' +
+  '<nav aria-label="Footer"><a href="/services">What it does</a><a href="/process">How it works</a><a href="/industries/staffing">Staffing agencies</a><a href="/contact">Contact</a>' +
   '<a href="https://www.instagram.com/vocorix/" target="_blank" rel="noopener noreferrer">Instagram</a>' +
   '<a href="https://www.linkedin.com/company/144046215/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav></div>' +
   '<div class="foot-bottom"><span>© ' + new Date().getFullYear() + ' Vocorix. AI receptionists and call automation.</span>' +
